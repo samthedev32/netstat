@@ -1,0 +1,10 @@
+services:
+  netstat:
+    image: eclipse-temurin:21-jre
+    container_name: netstat
+    restart: unless-stopped
+    ports:
+      - "9001:80"
+    volumes:
+      - ./netstat.jar:/netstat.jar:ro
+    command: ["java", "-jar", "netstat.jar"]
