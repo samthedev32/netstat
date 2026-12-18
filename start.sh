@@ -6,6 +6,6 @@ wget -nc https://github.com/samthedev32/netstat/releases/latest/download/docker-
 echo "Pulling latest release"
 wget -nc https://github.com/samthedev32/netstat/releases/latest/download/netstat.jar
 
-echo "You might be prompted for a sudo password for starting docker"
-sudo docker compose pull
-sudo docker compose up -d
+echo "Starting docker..."
+docker compose pull
+docker compose up -d
